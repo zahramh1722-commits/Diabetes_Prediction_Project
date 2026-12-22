@@ -1,2 +1,41 @@
-# Diabetes_Prediction_Project
-Comparison of Machine Learning Algorithms in Diabetes Prediction
+ مقایسه الگوریتم‌های یادگیری ماشین در پیش‌بینی دیابت
+
+ معرفی پروژه
+این مخزن شامل فایل‌های مربوط به پروژه دانشگاهی مقایسه الگوریتم‌های یادگیری ماشین در پیش‌بینی دیابت است. پیاده‌سازی الگوریتم‌ها با استفاده از نرم‌افزار RapidMiner Studio انجام شده است.
+
+نرم‌افزار مورد استفاده
+- RapidMiner Studio
+
+ مجموعه‌داده‌
+- `diabetes_dataset_with_notes.csv`
+
+
+
+ الگوریتم‌های پیاده‌سازی‌شده
+1. Decision Tree
+2. K-Nearest Neighbors (KNN)
+3. Random Forest
+4. Logistic Regression
+
+روش ارزیابی
+ارزیابی الگوریتم‌ها با روش Cross Validation و معیارهای زیر انجام شده است:
+- Accuracy
+- Classification Error
+- Precision
+- Recall
+- F-Measure
+ساختار مخزن
+- `Processes`: فایل‌های فرایندهای پیاده‌سازی‌شده در RapidMiner
+- `Datasets`: مجموعه‌داده‌های مورد استفاده
+- `Results`: تصاویر خروجی، نتایج ارزیابی و مقایسه الگوریتم‌ها
+
+ راهنمای اجرای پروژه
+۱. نرم‌افزار RapidMiner Studio را اجرا کنید.
+
+۲. فایل فرایند موردنظر با پسوند `.rmp` را باز کنید.
+
+۳. مسیر مجموعه‌داده مربوط به فرایند را بررسی و در صورت نیاز اصلاح کنید.
+
+۴. پس از اطمینان از اتصال صحیح داده‌ها، فرایند را اجرا کنید.
+
+۵. نتایج را در بخش Results مشاهده کنید.
